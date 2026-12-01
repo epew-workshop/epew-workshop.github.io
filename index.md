@@ -70,7 +70,42 @@ __TPC Chairs__
 
 ## Program Committee
 
- * TBD
+* Salvador Alcaraz, Miguel Hernandez University, Spain         
+* Paolo Ballarini, Centrale Supelec, France
+* Enrico Barbierato, Università Cattolica di Brescia, Italy
+* Peter Buchholz, TU Dortmund, Germany
+* Ana Busic, INRIA, France
+* Laura Carnevali, University of Florence, Italy
+* Davide Cerotti, Università del Piemonte Orientale, Italy
+* Koen De Turck, Ghent University, Belgium
+* Sarah Dendievel, ICHEC Brussels Management School, Belgium
+* Daniele Di Pompeo, University of L'Aquila, Italy
+* Ioannis Dimitriou, University of Ioannina, Greece
+* Josu Doncel, University of the Basque Country
+* Paul Ezhilchelvan, Newcastle University, UK
+* Dieter Fiems, Ghent University, Belgium
+* Sonja Filiposka, Ss. Cyril and Methodius University in Skopje, North Macedonia
+* Matthew Forshaw, Newcastle University, UK
+* Jean-Michel Fourneau, Universite de Versailles St Quentin, France
+* Giuliana Franceschinis, Università del Piemonte Orientale, Italy
+* Katja Gilly, Miguel Hernandez University, Spain
+* Marco Gribaudo, Politecnico di Milano, Italy
+* Andras Horvath, University of Turin, Italy
+* Mauro Iacono, Università degli Studi della Campania "Luigi Vanvitelli", Italy
+* Alain Jean-Marie, INRIA, France
+* Carlos Juiz, University of the Balearic Islands, Spain
+* Francesco Longo, University of Messina, Italy
+* Andrea Marin, Università Ca' Foscari Venezia, Italy
+* Ayane Nakamura, Keio University, Japan
+* Marco Paolieri, University of Southern California, USA
+* Tuan Phung-Duc, University of Tsukuba, Japan
+* Agapios Platis, University of the Aegean, Greece
+* Anne Remke, WWU Münster, Germany
+* Marco Scarpa, University of Messina, Italy
+* Markus Siegle, University of the Bundeswehr Munich, Germany
+* Ioannis Stefanakos, University of York, UK
+* Miklos Telek, Budapest University of Technology and Economics, Hungary
+* Nigel Thomas, Newcastle University, UK
  
 ## Contact
 For any questions, please don’t hesitate to contact us at: 
