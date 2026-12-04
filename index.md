@@ -106,6 +106,7 @@ __TPC Chairs__
 * Ioannis Stefanakos, University of York, UK
 * Miklos Telek, Budapest University of Technology and Economics, Hungary
 * Nigel Thomas, Newcastle University, UK
+* Hung Q. Nguyen, VNU University of Economics and Business, Vietnam
  
 ## Contact
 For any questions, please don’t hesitate to contact us at: 
